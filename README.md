@@ -23,7 +23,7 @@ time, so the same command gives a fresh call whenever the judge runs it.
 ## Run
 
 ```bash
-node main.js
+node main.ts
 ```
 
 No dependencies (built-ins only, Node 18+). Output is exactly one line,
